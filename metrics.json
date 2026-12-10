@@ -1,0 +1,43 @@
+{
+    "total_test_images": 633,
+    "overall_accuracy": 0.9036,
+    "macro_f1": 0.9023,
+    "weighted_f1": 0.9034,
+    "macro_precision": 0.9029,
+    "macro_recall": 0.9021,
+    "macro_roc_auc": 0.9855,
+    "per_class_metrics": {
+        "cataract": {
+            "precision": 0.947,
+            "recall": 0.9167,
+            "specificity": 0.9832,
+            "f1_score": 0.9316,
+            "roc_auc": 0.9917,
+            "support": 156
+        },
+        "diabetic_retinopathy": {
+            "precision": 0.9529,
+            "recall": 0.9818,
+            "specificity": 0.9829,
+            "f1_score": 0.9672,
+            "roc_auc": 0.9983,
+            "support": 165
+        },
+        "glaucoma": {
+            "precision": 0.8562,
+            "recall": 0.8278,
+            "specificity": 0.9564,
+            "f1_score": 0.8418,
+            "roc_auc": 0.9741,
+            "support": 151
+        },
+        "normal": {
+            "precision": 0.8554,
+            "recall": 0.882,
+            "specificity": 0.9492,
+            "f1_score": 0.8685,
+            "roc_auc": 0.9781,
+            "support": 161
+        }
+    }
+}

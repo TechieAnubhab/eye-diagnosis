@@ -1,0 +1,12 @@
+[project]
+name = "eye-diagnosis"
+version = "1.0.0"
+description = "Multi-class retinal fundus eye disease classification with PyTorch transfer learning and Grad-CAM explainability"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
